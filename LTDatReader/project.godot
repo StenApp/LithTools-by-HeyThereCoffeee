@@ -13,9 +13,15 @@ _global_script_classes=[ {
 "class": "LTB_PC",
 "language": "GDScript",
 "path": "res://Addons/LTBReader/Models/LTB_PC.gd"
+}, {
+"base": "Reference",
+"class": "LTB_Wrap_D3D",
+"language": "GDScript",
+"path": "res://Addons/LTBReader/Models/LTB_Wrap_D3D.gd"
 } ]
 _global_script_class_icons={
-"LTB_PC": ""
+"LTB_PC": "",
+"LTB_Wrap_D3D": ""
 }
 
 [application]
